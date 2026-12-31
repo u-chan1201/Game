@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>f32329a3-cc70-4f2f-8186-324a5b3dbf61</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>4877be50-d82b-49ce-b825-5f640c3498cf</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dds;dlg;fbx;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tga;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{d3893834-3ecb-4bab-957b-eb9da1c9396c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\PlayScene">
+      <UniqueIdentifier>{b4678a0a-dfc0-4cef-a03a-dbec378e284d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface">
+      <UniqueIdentifier>{5995e9c8-7eb6-479d-8602-e9ca7d6fd0fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\TitleScene">
+      <UniqueIdentifier>{9437b716-1b2c-4d25-99cd-cb9d53476c11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation">
+      <UniqueIdentifier>{e43161f6-afc3-409e-b3b4-182ec99a27ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe">
+      <UniqueIdentifier>{b6c001b6-a6e3-48e5-a62a-02b0911aeb90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Player">
+      <UniqueIdentifier>{d1f9fe48-efe0-4225-b3ea-36887adee164}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Camera">
+      <UniqueIdentifier>{93b75d4c-845b-4026-93cd-eef26747939c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Enemy">
+      <UniqueIdentifier>{a05cd3f3-658d-4006-9051-e0c096076061}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Move">
+      <UniqueIdentifier>{44561926-2236-41cf-b192-19f3cf043227}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\InputManager">
+      <UniqueIdentifier>{44635f61-4b0e-49d0-9d0a-14a8663d96cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Message">
+      <UniqueIdentifier>{fa93f658-fe0d-4f7f-99b5-1833dbfa7294}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Parameter">
+      <UniqueIdentifier>{c3d64ac7-02fc-4216-9310-34a9e2b87942}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Collision">
+      <UniqueIdentifier>{c4c551f4-b405-41fc-b10a-46fb473f4d65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\BehaviorTreeNode">
+      <UniqueIdentifier>{7eb5de5a-2e4e-4de5-a341-3fc91e922e89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\BehaviorTreeNode\BehaviorTree">
+      <UniqueIdentifier>{4bf735ce-07f7-47f6-b695-37f7ea58fc69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Character">
+      <UniqueIdentifier>{5b4de2f9-795c-453c-b904-ba1da46d616b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Ground">
+      <UniqueIdentifier>{601be08d-45e2-448a-971e-4b423fd8450b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Obstacles">
+      <UniqueIdentifier>{cd9e7971-d1df-4f39-975e-a11186aa4e33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Abe\Sound">
+      <UniqueIdentifier>{0b20cc8e-47cf-4262-a29a-16070f8b41af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\ResultScene">
+      <UniqueIdentifier>{74f054fa-f49c-45f2-a3be-a5052cd58b68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{48a86b72-cb62-4e44-94b2-9ea877fe38b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Models">
+      <UniqueIdentifier>{c12a19b3-7347-4aa9-91f4-ba10b1a567d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\obj">
+      <UniqueIdentifier>{15adee4b-76d4-4acb-a70b-0105f07cae04}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="StepTimer.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceResources.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\PlayScene\PlayScene.h">
+      <Filter>Scene\PlayScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\GameContext.h">
+      <Filter>Abe</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\SceneBase.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugCamera.h" />
+    <ClInclude Include="Abe\Player\Player.h">
+      <Filter>Abe\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Observer\IStateObserver.h">
+      <Filter>Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Message\Message.h">
+      <Filter>Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\TitleScene\TitleScene.h">
+      <Filter>Scene\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Camera\TPSCamera.h">
+      <Filter>Abe\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Enemy\Enemy.h">
+      <Filter>Abe\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\BackWalking.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\Blocking.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\Idling.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\LeftWalking.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\Move.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\RightWalking.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\Running.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\TitleScene\StartTexture.h">
+      <Filter>Scene\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Message\Messanger.h">
+      <Filter>Abe\Message</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\TitleScene\TitleTexture.h">
+      <Filter>Scene\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTreeNode.h">
+      <Filter>Abe\BehaviorTreeNode</Filter>
+    </ClInclude>
+    <ClInclude Include="Scecne\TitleScene\TranslationScene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Parameter\Parameter.h">
+      <Filter>Abe\Parameter</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\InputManager\InputManager.h">
+      <Filter>Abe\InputManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLookAtPlayer.h">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSelecter.h">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendActionMessage.h">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSequence.h">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Collision\AABBCollision.h">
+      <Filter>Abe\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Collision\CollisionManager.h">
+      <Filter>Abe\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Collision\SphereCollision.h">
+      <Filter>Abe\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Character\Character.h">
+      <Filter>Abe\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Ground\Ground.h">
+      <Filter>Abe\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Obstacles\Table.h">
+      <Filter>Abe\Obstacles</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\BackStep.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\Down.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\StundUp.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Animation.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Sound\AudioManager.h">
+      <Filter>Abe\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\SideHitReaction.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Abe\Move\HitReaction.h">
+      <Filter>Abe\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionRenderer.h" />
+    <ClInclude Include="DebugDraw.h" />
+    <ClInclude Include="DebugHp.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendBlockMessage.h" />
+    <ClInclude Include="Abe\Enemy\EnemyAI.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeConditionAction.h" />
+    <ClInclude Include="Abe\Move\Parry.h" />
+    <ClInclude Include="Abe\Move\HeavyAttack.h" />
+    <ClInclude Include="DebugStamina.h" />
+    <ClInclude Include="Abe\Move\LightAttack.h" />
+    <ClInclude Include="Abe\Move\LightAttack2.h" />
+    <ClInclude Include="Abe\Move\Smash.h" />
+    <ClInclude Include="Abe\Obstacles\Wall.h" />
+    <ClInclude Include="Abe\Move\ParryReaction.h" />
+    <ClInclude Include="Abe\Effect\EffectManager.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLightAttackStreak.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeHeavyAttackStreak.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeBlockRatio.h" />
+    <ClInclude Include="Scecne\GameResult.h" />
+    <ClInclude Include="Scecne\WinScene\WinScene.h" />
+    <ClInclude Include="Scecne\LoseScene\LoseScene.h" />
+    <ClInclude Include="Abe\UI\WinUI\WinUI.h" />
+    <ClInclude Include="Abe\UI\LoseUI\LoseUI.h" />
+    <ClInclude Include="Abe\UI\GuardBreakeUI\GuardBreakeUI.h" />
+    <ClInclude Include="Abe\UI\HpUI\HpUI.h" />
+    <ClInclude Include="Abe\UI\StaminaUI\StaminaUI.h" />
+    <ClInclude Include="Abe\PlayerActionCounter\PlayerActionCounter.h" />
+    <ClInclude Include="Scecne\SceneManager\SceneManager.h" />
+    <ClInclude Include="Scecne\SceneState\SceneState.h" />
+    <ClInclude Include="Abe\UI\MissionUI\MissionUI.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="DeviceResources.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Scecne\PlayScene\PlayScene.cpp">
+      <Filter>Scene\PlayScene</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugCamera.cpp" />
+    <ClCompile Include="Abe\Player\Player.cpp">
+      <Filter>Abe\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scecne\TitleScene\TitleScene.cpp">
+      <Filter>Scene\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Camera\TPSCamera.cpp">
+      <Filter>Abe\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Enemy\Enemy.cpp">
+      <Filter>Abe\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\BackWalking.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\Blocking.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\Idling.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\LeftWalking.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\RightWalking.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\Running.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Scecne\TitleScene\StartTexture.cpp">
+      <Filter>Scene\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Message\Messanger.cpp">
+      <Filter>Abe\Message</Filter>
+    </ClCompile>
+    <ClCompile Include="Scecne\TitleScene\TitleTexture.cpp">
+      <Filter>Scene\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scecne\TitleScene\TranslationScene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Parameter\Parameter.cpp">
+      <Filter>Abe\Parameter</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\InputManager\InputManager.cpp">
+      <Filter>Abe\InputManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLookAtPlayer.cpp">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSelecter.cpp">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendActionMessage.cpp">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSequence.cpp">
+      <Filter>Abe\BehaviorTreeNode\BehaviorTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Collision\AABBCollision.cpp">
+      <Filter>Abe\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Collision\CollisionManager.cpp">
+      <Filter>Abe\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Collision\SphereCollision.cpp">
+      <Filter>Abe\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Character\Character.cpp">
+      <Filter>Abe\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Ground\Ground.cpp">
+      <Filter>Abe\Ground</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Obstacles\Table.cpp">
+      <Filter>Abe\Obstacles</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\BackStep.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\Down.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\StundUp.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Animation.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Sound\AudioManager.cpp">
+      <Filter>Abe\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\SideHitReaction.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Abe\Move\HitReaction.cpp">
+      <Filter>Abe\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionRenderer.cpp" />
+    <ClCompile Include="DebugDraw.cpp" />
+    <ClCompile Include="DebugHp.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendBlockMessage.cpp" />
+    <ClCompile Include="Abe\Enemy\EnemyAI.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeConditionAction.cpp" />
+    <ClCompile Include="Abe\Move\Parry.cpp" />
+    <ClCompile Include="Abe\Move\HeavyAttack.cpp" />
+    <ClCompile Include="DebugStamina.cpp" />
+    <ClCompile Include="Abe\Move\LightAttack.cpp" />
+    <ClCompile Include="Abe\Move\LightAttack2.cpp" />
+    <ClCompile Include="Abe\Move\Smash.cpp" />
+    <ClCompile Include="Abe\Obstacles\Wall.cpp" />
+    <ClCompile Include="Abe\Move\ParryReaction.cpp" />
+    <ClCompile Include="Abe\Effect\EffectManager.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLightAttackStreak.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeHeavyAttackStreak.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeBlockRatio.cpp" />
+    <ClCompile Include="Scecne\WinScene\WinScene.cpp" />
+    <ClCompile Include="Scecne\LoseScene\LoseScene.cpp" />
+    <ClCompile Include="Abe\UI\WinUI\WinUI.cpp" />
+    <ClCompile Include="Abe\UI\LoseUI\LoseUI.cpp" />
+    <ClCompile Include="Abe\UI\GuardBreakeUI\GuardBreakeUI.cpp" />
+    <ClCompile Include="Abe\UI\HpUI\HpUI.cpp" />
+    <ClCompile Include="Abe\UI\StaminaUI\StaminaUI.cpp" />
+    <ClCompile Include="Abe\PlayerActionCounter\PlayerActionCounter.cpp" />
+    <ClCompile Include="Scecne\SceneManager\SceneManager.cpp" />
+    <ClCompile Include="Abe\UI\MissionUI\MissionUI.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="resource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="directx.ico">
+      <Filter>Assets</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="settings.manifest">
+      <Filter>Assets</Filter>
+    </Manifest>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\Obj\Desk.mtl" />
+    <None Include="Resources\Models\Table.cmo">
+      <Filter>Resources\Models</Filter>
+    </None>
+    <None Include="Resources\Obj\Door.mtl">
+      <Filter>Resources\obj</Filter>
+    </None>
+    <None Include="Resources\Obj\Table.mtl">
+      <Filter>Resources\obj</Filter>
+    </None>
+    <None Include="Resources\Obj\Wall.mtl" />
+    <None Include="Resources\Obj\Window.mtl" />
+    <None Include="Resources\Obj\G.mtl" />
+    <None Include="Resources\Obj\WA.mtl" />
+  </ItemGroup>
+  <ItemGroup>
+    <MeshContentTask Include="Resources\Obj\Table.obj">
+      <Filter>Resources\obj</Filter>
+    </MeshContentTask>
+    <MeshContentTask Include="Resources\Obj\Wall.obj" />
+    <MeshContentTask Include="Resources\Obj\Skydome.obj" />
+    <MeshContentTask Include="Resources\Obj\Window.obj" />
+    <MeshContentTask Include="Resources\Obj\G.obj" />
+    <MeshContentTask Include="Resources\Obj\WA.obj" />
+  </ItemGroup>
+</Project>

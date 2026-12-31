@@ -1,0 +1,398 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <RootNamespace>MyGame</RootNamespace>
+    <ProjectGuid>{df3e49a4-b2f0-48ba-9daf-fb843d34c2f6}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\MeshContentTask.props" />
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\ImageContentTask.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/Zc:__cplusplus /ZH:SHA_256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>Effekseerd.lib;EffekseerRendererDX11d.lib;EffekseerRendererCommond.lib;d3d11.lib;dxgi.lib;dxguid.lib;uuid.lib;kernel32.lib;user32.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Effekseer\lib</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/Zc:__cplusplus /ZH:SHA_256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>Effekseerd.lib;EffekseerRendererDX11d.lib;EffekseerRendererCommond.lib;d3d11.lib;dxgi.lib;dxguid.lib;uuid.lib;kernel32.lib;user32.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Effekseer\lib</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/Zc:__cplusplus /ZH:SHA_256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>Effekseer.lib;EffekseerRendererDX11.lib;EffekseerRendererCommon.lib;d3d11.lib;dxgi.lib;dxguid.lib;uuid.lib;kernel32.lib;user32.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Effekseer\lib</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/Zc:__cplusplus /ZH:SHA_256 %(AdditionalOptions)</AdditionalOptions>
+      <GuardEHContMetadata>false</GuardEHContMetadata>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>Effekseer.lib;EffekseerRendererDX11.lib;EffekseerRendererCommon.lib;d3d11.lib;dxgi.lib;dxguid.lib;uuid.lib;kernel32.lib;user32.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Effekseer\lib</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeBlockRatio.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeConditionAction.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeHeavyAttackStreak.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLightAttackStreak.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLookAtPlayer.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendBlockMessage.h" />
+    <ClInclude Include="Abe\Collision\AABBCollision.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTreeNode.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSelecter.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendActionMessage.h" />
+    <ClInclude Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSequence.h" />
+    <ClInclude Include="Abe\Camera\TPSCamera.h" />
+    <ClInclude Include="Abe\Character\Character.h" />
+    <ClInclude Include="Abe\Effect\EffectManager.h" />
+    <ClInclude Include="Abe\Enemy\Enemy.h" />
+    <ClInclude Include="Abe\GameContext.h" />
+    <ClInclude Include="Abe\Ground\Ground.h" />
+    <ClInclude Include="Abe\InputManager\InputManager.h" />
+    <ClInclude Include="Abe\Message\Messanger.h" />
+    <ClInclude Include="Abe\Move\BackStep.h" />
+    <ClInclude Include="Abe\Move\BackWalking.h" />
+    <ClInclude Include="Abe\Move\Blocking.h" />
+    <ClInclude Include="Abe\Move\Down.h" />
+    <ClInclude Include="Abe\Move\HeavyAttack.h" />
+    <ClInclude Include="Abe\Move\HitReaction.h" />
+    <ClInclude Include="Abe\Move\Idling.h" />
+    <ClInclude Include="Abe\Move\LeftWalking.h" />
+    <ClInclude Include="Abe\Move\LightAttack.h" />
+    <ClInclude Include="Abe\Move\LightAttack2.h" />
+    <ClInclude Include="Abe\Move\Move.h" />
+    <ClInclude Include="Abe\Move\Parry.h" />
+    <ClInclude Include="Abe\Move\ParryReaction.h" />
+    <ClInclude Include="Abe\Move\RightWalking.h" />
+    <ClInclude Include="Abe\Move\Running.h" />
+    <ClInclude Include="Abe\Move\SideHitReaction.h" />
+    <ClInclude Include="Abe\Move\Smash.h" />
+    <ClInclude Include="Abe\Move\StundUp.h" />
+    <ClInclude Include="Abe\Obstacles\Wall.h" />
+    <ClInclude Include="Abe\Parameter\Parameter.h" />
+    <ClInclude Include="Abe\PlayerActionCounter\PlayerActionCounter.h" />
+    <ClInclude Include="Abe\Player\Player.h" />
+    <ClInclude Include="Abe\UI\GuardBreakeUI\GuardBreakeUI.h" />
+    <ClInclude Include="Abe\UI\HpUI\HpUI.h" />
+    <ClInclude Include="Abe\UI\LoseUI\LoseUI.h" />
+    <ClInclude Include="Abe\UI\MissionUI\MissionUI.h" />
+    <ClInclude Include="Abe\UI\StaminaUI\StaminaUI.h" />
+    <ClInclude Include="Abe\UI\WinUI\WinUI.h" />
+    <ClInclude Include="Animation\Animation.h" />
+    <ClInclude Include="Abe\Collision\CollisionManager.h" />
+    <ClInclude Include="Abe\Sound\AudioManager.h" />
+    <ClInclude Include="CollisionRenderer.h" />
+    <ClInclude Include="DebugCamera.h" />
+    <ClInclude Include="DebugDraw.h" />
+    <ClInclude Include="DebugHp.h" />
+    <ClInclude Include="DebugStamina.h" />
+    <ClInclude Include="DeviceResources.h" />
+    <ClInclude Include="Abe\Enemy\EnemyAI.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="Abe\Observer\IStateObserver.h" />
+    <ClInclude Include="Abe\Message\Message.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Scecne\GameResult.h" />
+    <ClInclude Include="Scecne\LoseScene\LoseScene.h" />
+    <ClInclude Include="Scecne\PlayScene\PlayScene.h" />
+    <ClInclude Include="Scecne\SceneBase.h" />
+    <ClInclude Include="Scecne\SceneManager\SceneManager.h" />
+    <ClInclude Include="Scecne\SceneState\SceneState.h" />
+    <ClInclude Include="Scecne\TitleScene\StartTexture.h" />
+    <ClInclude Include="Scecne\TitleScene\TitleScene.h" />
+    <ClInclude Include="Scecne\TitleScene\TitleTexture.h" />
+    <ClInclude Include="Scecne\TitleScene\TranslationScene.h" />
+    <ClInclude Include="Abe\Collision\SphereCollision.h" />
+    <ClInclude Include="Scecne\WinScene\WinScene.h" />
+    <ClInclude Include="StepTimer.h" />
+    <ClInclude Include="Abe\Obstacles\Table.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeBlockRatio.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeConditionAction.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeHeavyAttackStreak.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLightAttackStreak.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeLookAtPlayer.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendBlockMessage.cpp" />
+    <ClCompile Include="Abe\Collision\AABBCollision.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSelecter.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSendActionMessage.cpp" />
+    <ClCompile Include="Abe\BehaviorTreeNode\BehaviorTree\BehaviorTreeSequence.cpp" />
+    <ClCompile Include="Abe\Camera\TPSCamera.cpp" />
+    <ClCompile Include="Abe\Character\Character.cpp" />
+    <ClCompile Include="Abe\Effect\EffectManager.cpp" />
+    <ClCompile Include="Abe\Enemy\Enemy.cpp" />
+    <ClCompile Include="Abe\Ground\Ground.cpp" />
+    <ClCompile Include="Abe\InputManager\InputManager.cpp" />
+    <ClCompile Include="Abe\Message\Messanger.cpp" />
+    <ClCompile Include="Abe\Move\BackStep.cpp" />
+    <ClCompile Include="Abe\Move\BackWalking.cpp" />
+    <ClCompile Include="Abe\Move\Blocking.cpp" />
+    <ClCompile Include="Abe\Move\Down.cpp" />
+    <ClCompile Include="Abe\Move\HeavyAttack.cpp" />
+    <ClCompile Include="Abe\Move\HitReaction.cpp" />
+    <ClCompile Include="Abe\Move\Idling.cpp" />
+    <ClCompile Include="Abe\Move\LeftWalking.cpp" />
+    <ClCompile Include="Abe\Move\LightAttack.cpp" />
+    <ClCompile Include="Abe\Move\LightAttack2.cpp" />
+    <ClCompile Include="Abe\Move\Parry.cpp" />
+    <ClCompile Include="Abe\Move\ParryReaction.cpp" />
+    <ClCompile Include="Abe\Move\RightWalking.cpp" />
+    <ClCompile Include="Abe\Move\Running.cpp" />
+    <ClCompile Include="Abe\Move\SideHitReaction.cpp" />
+    <ClCompile Include="Abe\Move\Smash.cpp" />
+    <ClCompile Include="Abe\Move\StundUp.cpp" />
+    <ClCompile Include="Abe\Obstacles\Wall.cpp" />
+    <ClCompile Include="Abe\Parameter\Parameter.cpp" />
+    <ClCompile Include="Abe\PlayerActionCounter\PlayerActionCounter.cpp" />
+    <ClCompile Include="Abe\Player\Player.cpp" />
+    <ClCompile Include="Abe\UI\GuardBreakeUI\GuardBreakeUI.cpp" />
+    <ClCompile Include="Abe\UI\HpUI\HpUI.cpp" />
+    <ClCompile Include="Abe\UI\LoseUI\LoseUI.cpp" />
+    <ClCompile Include="Abe\UI\MissionUI\MissionUI.cpp" />
+    <ClCompile Include="Abe\UI\StaminaUI\StaminaUI.cpp" />
+    <ClCompile Include="Abe\UI\WinUI\WinUI.cpp" />
+    <ClCompile Include="Animation\Animation.cpp" />
+    <ClCompile Include="Abe\Collision\CollisionManager.cpp" />
+    <ClCompile Include="Abe\Sound\AudioManager.cpp" />
+    <ClCompile Include="CollisionRenderer.cpp" />
+    <ClCompile Include="DebugCamera.cpp" />
+    <ClCompile Include="DebugDraw.cpp" />
+    <ClCompile Include="DebugHp.cpp" />
+    <ClCompile Include="DebugStamina.cpp" />
+    <ClCompile Include="DeviceResources.cpp" />
+    <ClCompile Include="Abe\Enemy\EnemyAI.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Scecne\LoseScene\LoseScene.cpp" />
+    <ClCompile Include="Scecne\PlayScene\PlayScene.cpp" />
+    <ClCompile Include="Scecne\SceneManager\SceneManager.cpp" />
+    <ClCompile Include="Scecne\TitleScene\StartTexture.cpp" />
+    <ClCompile Include="Scecne\TitleScene\TitleScene.cpp" />
+    <ClCompile Include="Scecne\TitleScene\TitleTexture.cpp" />
+    <ClCompile Include="Scecne\TitleScene\TranslationScene.cpp" />
+    <ClCompile Include="Abe\Collision\SphereCollision.cpp" />
+    <ClCompile Include="Abe\Obstacles\Table.cpp" />
+    <ClCompile Include="Scecne\WinScene\WinScene.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="resource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="directx.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="settings.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\Models\Table.cmo" />
+    <None Include="Resources\Obj\Desk.mtl" />
+    <None Include="Resources\Obj\Door.mtl">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="Resources\Obj\G.mtl" />
+    <None Include="Resources\Obj\Table.mtl">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="Resources\Obj\WA.mtl" />
+    <None Include="Resources\Obj\Wall.mtl" />
+    <None Include="Resources\Obj\Window.mtl" />
+  </ItemGroup>
+  <ItemGroup>
+    <MeshContentTask Include="Resources\Obj\G.obj" />
+    <MeshContentTask Include="Resources\Obj\Skydome.obj">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </MeshContentTask>
+    <MeshContentTask Include="Resources\Obj\Table.obj">
+      <FileType>Document</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </MeshContentTask>
+    <MeshContentTask Include="Resources\Obj\WA.obj" />
+    <MeshContentTask Include="Resources\Obj\Wall.obj">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </MeshContentTask>
+    <MeshContentTask Include="Resources\Obj\Window.obj" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="..\packages\directxtk_desktop_win10.2026.5.8.1\build\native\directxtk_desktop_win10.targets" Condition="Exists('..\packages\directxtk_desktop_win10.2026.5.8.1\build\native\directxtk_desktop_win10.targets')" />
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\MeshContentTask.targets" />
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\ImageContentTask.targets" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>このプロジェクトは、このコンピューター上にない NuGet パッケージを参照しています。それらのパッケージをダウンロードするには、[NuGet パッケージの復元] を使用します。詳細については、http://go.microsoft.com/fwlink/?LinkID=322105 を参照してください。見つからないファイルは {0} です。</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\directxtk_desktop_win10.2026.5.8.1\build\native\directxtk_desktop_win10.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\directxtk_desktop_win10.2026.5.8.1\build\native\directxtk_desktop_win10.targets'))" />
+  </Target>
+</Project>

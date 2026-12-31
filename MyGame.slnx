@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyGame/MyGame.vcxproj" Id="df3e49a4-b2f0-48ba-9daf-fb843d34c2f6" />
+  <Project Path="NeuralNetworkTraining/NeuralNetworkTraining.vcxproj" Id="1c38020a-4df3-42b2-8384-932efa30111b" />
+</Solution>
